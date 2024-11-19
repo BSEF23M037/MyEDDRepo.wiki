@@ -64,32 +64,23 @@ _**Helpful Resources:**_
 
 **Official Website:**
 
-https://easydigitaldownloads.com/
-
-Explore core features, discover extensions, and stay updated with news and releases.
+https://easydigitaldownloads.com/ Explore core features, discover extensions, and stay updated with news and releases.
 
 **Documentation:**
 
-https://easydigitaldownloads.com/docs/
-
-Includes setup guides, troubleshooting tips, and developer references.
+https://easydigitaldownloads.com/docs/ Includes setup guides, troubleshooting tips, and developer references.
 
 _**FAQ:**_
 
-https://easydigitaldownloads.com/support/
-
-Quickly find answers to common questions.
+https://easydigitaldownloads.com/support/ Quickly find answers to common questions.
 
 _**Contributions:**_
 
-Anyone is welcome to contribute to Easy Digital Downloads. Please read the 
-https://github.com/awesomemotive/easy-digital-downloads/blob/master/CONTRIBUTING.md to this repository.
+Anyone is welcome to contribute to Easy Digital Downloads. Please read the  https://github.com/awesomemotive/easy-digital-downloads/blob/master/CONTRIBUTING.md to this repository.
 
 _**Code Repository:**_
 
-https://github.com/awesomemotive/easy-digital-downloads/tree/master?tab=readme-ov-file
-
-View, fork, or contribute to the EDD codebase.
+https://github.com/awesomemotive/easy-digital-downloads/tree/master?tab=readme-ov-file View, fork, or contribute to the EDD codebase.
 
 _**Installation:**_
 
