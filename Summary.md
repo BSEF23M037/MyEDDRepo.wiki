@@ -4,7 +4,7 @@ Added key features of Easy Digital Downloads (EDD).
 
 Included system architecture diagram and link.
 
-Updated use cases section.
+Use cases section, Generic Use.
 
 Provided helpful resources with links to the official website, documentation, FAQ, and GitHub repository.
 
