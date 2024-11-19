@@ -48,12 +48,17 @@ https://1drv.ms/b/c/5b93e81511ab7fcf/ESpYdHCdoz9BoBz1H7EKdOUBIXZpFb4QXP8eFK0Ze7A
 
 _**Use Cases:**_
 
+Store owners using Easy Digital Downloads can list and sell digital products, manage pricing, handle payments, track customer data, generate reports, and create discounts. They can integrate extensions and customize the plugin. Customers can browse, purchase, and securely download products, while developers manage license keys, integrate extensions, and customize the code.
+
+_**Use Case Diagram:**_ https://1drv.ms/b/c/5b93e81511ab7fcf/EXK4PuXTp-JFl5t7rhX0lT0Blb73Bc7vJF3zGJKkmLGmzQ?e=N6sSWv
+
 ***
 
 _**Generic Use:**_
 
-***
+Easy Digital Downloads (EDD) is a popular WordPress plugin designed for managing digital product sales. It offers an easy way to sell digital files such as software, ebooks, and audio or video content directly from a WordPress website. The plugin simplifies payment processing, product delivery, and customer management, making it ideal for online businesses that want to sell digital goods. EDD supports multiple payment gateways, provides detailed sales reporting, integrates with various extensions for added functionality, and allows store owners to manage discounts, licenses, and subscriptions efficiently. Its flexible features make it a solid choice for anyone looking to monetize digital content online.
 
+***
 
 _**Helpful Resources:**_
 
