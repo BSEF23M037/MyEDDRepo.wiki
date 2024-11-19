@@ -68,10 +68,15 @@ Explore core features, discover extensions, and stay updated with news and relea
 https://easydigitaldownloads.com/ 
 
 **Documentation:**
+
  Includes setup guides, troubleshooting tips, and developer references.
+
 https://easydigitaldownloads.com/docs/
+
 _**FAQ:**_
+
 Quickly find answers to common questions.
+
 https://easydigitaldownloads.com/support/ 
 
 _**Contributions:**_
