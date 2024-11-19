@@ -13,27 +13,27 @@ Find more information at: https://1drv.ms/x/c/5b93e81511ab7fcf/ETiIdhYu03pHsYxZt
 
 _**Key Features and Characteristics:**_
 
-**1. Open Source and Customizable**
+**1. Open Source and Customizable:**
 
 EDD is open-source and licensed under GPL, allowing developers to modify and extend its functionality to meet unique needs.
 
-**2. Purpose-Built for Digital Goods**
+**2. Purpose-Built for Digital Goods:**
 
 EDD is specifically designed for selling digital products, making it ideal for managing eBooks, software licenses, audio files, online courses, and more.
 
-**3. Extensive Payment Gateway Support**
+**3. Extensive Payment Gateway Support:**
 
 Seamlessly integrates with multiple payment gateways, including Stripe, PayPal, and Authorize.Net, for secure and flexible transactions.
 
-**4. Advanced Reporting and Analytics**
+**4. Advanced Reporting and Analytics:**
 
 Gain actionable insights with built-in reporting tools, including detailed sales data, customer metrics, and earnings reports.
 
-**5. Scalable and Extensible**
+**5. Scalable and Extensible:**
 
 EDD’s extensive add-ons ecosystem empowers you to scale your store by adding features like subscription billing, affiliate management, and advanced marketing tools.
 
-**6. Developer-Friendly Framework**
+**6. Developer-Friendly Framework:**
 
 Built with developers in mind, EDD includes hooks, filters, and APIs, making it highly customizable and easy to integrate with third-party applications.
 
