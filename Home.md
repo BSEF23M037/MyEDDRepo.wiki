@@ -64,15 +64,15 @@ _**Helpful Resources:**_
 
 **Official Website:**
 
-https://easydigitaldownloads.com/ Explore core features, discover extensions, and stay updated with news and releases.
+Explore core features, discover extensions, and stay updated with news and releases.
+https://easydigitaldownloads.com/ 
 
 **Documentation:**
-
-https://easydigitaldownloads.com/docs/ Includes setup guides, troubleshooting tips, and developer references.
-
+ Includes setup guides, troubleshooting tips, and developer references.
+https://easydigitaldownloads.com/docs/
 _**FAQ:**_
-
-https://easydigitaldownloads.com/support/ Quickly find answers to common questions.
+Quickly find answers to common questions.
+https://easydigitaldownloads.com/support/ 
 
 _**Contributions:**_
 
@@ -91,17 +91,13 @@ Step-by-Step Guide
 2.Clone the repository directly from GitHub:
 git clone https://github.com/easydigitaldownloads/easy-digital-downloads.git  
 
-3.Alternatively, download the ZIP file:
-
-https://github.com/awesomemotive/easy-digital-downloads/archive/refs/heads/main.zip
+3.Alternatively, download the ZIP file: https://github.com/awesomemotive/easy-digital-downloads/archive/refs/heads/main.zip
 
 This will provide the latest developer version of EDD.
 
 _**Bugs:**_
 
-If you encounter any issues, please report them via GitHub Issues:
-
-https://github.com/awesomemotive/easy-digital-downloads/issues
+If you encounter any issues, please report them via GitHub Issues: https://github.com/awesomemotive/easy-digital-downloads/issues
 
 _**Plugin Overview:**_
 
